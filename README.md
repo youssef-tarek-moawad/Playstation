@@ -37,6 +37,11 @@ The framework consists of several main classes:
 
 ### 4.1 Numerical Tic-Tac-Toe
 Implemented by: Ibrahim Alaa.
+- A 3×3 Numerical Tic-Tac-Toe game.
+- Each player can have a maximum of three numbers on the board.
+- When a player places a fourth number, their oldest number is removed.
+- Player 1 chooses a numerical set, and Player 2 receives the opposite set.
+Note: Instead of X and O, players use numbers. For example, Player 1 uses odd numbers (1, 3, 5, ...) and Player 2 uses even numbers (2, 4, 6, ...).
 
 ### 4.2 Infinity Tic-Tac-Toe
 Implemented by: Jana Mahmoud.
