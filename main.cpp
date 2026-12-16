@@ -4,6 +4,16 @@
 
 #include "NumericalTicTacToe.h"
 #include "InfinityTicTacToe.h"
+#include "FourByFourTicTacToe.h"
+#include "FourInARow.h"
+#include "5By5TicTacToe.h"
+#include "DiamondTicTacToe.h"
+#include "MemoryTicTacToe.h"
+#include "MisereTicTacToe.h"
+#include "SUS.h"
+#include "WordTicTacToe.h"
+#include "PyramidTicTacToe.h"
+
 
 using namespace std;
 
@@ -98,8 +108,17 @@ int main()
     do
     {
         cout << "\n========== BOARD GAMES ==========\n";
-        cout << "1. Numerical Tic-Tac-Toe\n";
-        cout << "2. Infinity Tic-Tac-Toe\n";
+        cout << "1. Sus Tic-Tac-Toe\n";
+        cout << "2. Four-in-a-row Tic-Tac-Toe\n";
+        cout << "3. 4*4 Tic-Tac-Toe\n";
+        cout << "4. 5*5 Tic-Tac-Toe\n";
+        cout << "5. Word Tic-Tac-Toe\n";
+        cout << "6. Misere Tic-Tac-Toe\n";
+        cout << "7. Diamond Tic-Tac-Toe\n";
+        cout << "8. Pyramid Tic-Tac-Toe\n";
+        cout << "9. Numerical Tic-Tac-Toe\n";
+        cout << "10. Infinity Tic-Tac-Toe\n";
+        cout << "11. Memory Tic-Tac-Toe\n";
         cout << "0. Exit\n";
         cout << "Choose a game: ";
 
@@ -114,13 +133,39 @@ int main()
         switch (choice)
         {
         case 1:
+                play_sus();
+                break;
+        case 2:
+            play_fourInARow();
+            break;
+        case 3:
+            play_fourByFour();
+            break;
+        case 4:
+            play_fiveByFive();
+            break;
+        case 5:
+            play_word();
+            break;
+        case 6:
+            play_misere();
+            break;
+        case 7:
+            play_diamond();
+            break;
+        case 8:
+            play_pyramid();
+            break;
+        case 9:
             play_numerical();
             break;
 
-        case 2:
+        case 10:
             play_infinity();
             break;
 
+        case 11:
+            play_memory();
         case 0:
             cout << "Goodbye!\n";
             break;
